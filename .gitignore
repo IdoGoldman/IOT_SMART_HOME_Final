@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+.venv/
+.demo_pids
+data_manager.log
+tb_token.txt
+control_center.log
